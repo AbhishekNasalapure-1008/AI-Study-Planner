@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+motor
+pydantic
+pydantic-settings
+python-dotenv
+langchain-google-genai
+apscheduler
+firebase-admin
+python-multipart
